@@ -275,11 +275,11 @@ export const CURRICULUM_CHAPTERS = [
     estimatedMinutes: 25,
     prerequisites: ['Bab 4: Peluang Suatu Kejadian'],
     objectives: [
-      'Memahami konsep kejadian komplemen $A^c$ (atau $A'$) sebagai peristiwa "bukan $A$".',
+      "Memahami konsep kejadian komplemen $A^c$ (atau $A^c$) sebagai peristiwa "bukan $A$".',
       'Menggunakan identitas $P(A) + P(A^c) = 1$ untuk mempermudah perhitungan soal "minimal satu".'
     ],
     fromZeroExplanation:
-      'Komplemen dari kejadian $A$, ditulis $A^c$ atau $A'$, adalah himpunan seluruh titik sampel di ruang sampel $S$ yang TIDAK termasuk dalam $A$. Dalam setiap percobaan, kejadian $A$ pasti terjadi atau tidak terjadi—tidak ada kemungkinan ketiga.',
+      'Komplemen dari kejadian $A$, ditulis $A^c$ atau $A^c$, adalah himpunan seluruh titik sampel di ruang sampel $S$ yang TIDAK termasuk dalam $A$. Dalam setiap percobaan, kejadian $A$ pasti terjadi atau tidak terjadi—tidak ada kemungkinan ketiga.',
     analogy:
       'Jika peluang seorang pemanah mengenai sasaran adalah $0{,}85$ ($85\%$), maka peluang ia meleset (tidak mengenai sasaran) adalah sisanya, yakni $1 - 0{,}85 = 0{,}15$ ($15\%$).',
     whyFormulaWorks:
@@ -287,7 +287,7 @@ export const CURRICULUM_CHAPTERS = [
     formulas: [
       {
         name: 'Identitas Peluang Komplemen',
-        latex: 'P(A^c) = 1 - P(A)',
+        latex: "P(A^c) = 1 - P(A)",).
         notes: 'Sangat efisien untuk menghitung peluang "minimal satu berhasil" $= 1 - P(\text{semua gagal})$.'
       }
     ],
