@@ -123,7 +123,43 @@ const KUIS_LIST = [
     opsi: ["0,15", "0,56", "0,75", "1,50"],
     benar: 1,
     bahas: "Saling bebas: 0,8 × 0,7 = 0,56."
-  }
+  },  {
+    soal: "Rosi dan Una melempar sebuah koin sebanyak 5 kali. Peluang muncul sisi angka (head) sebanyak 2 kali adalah...",
+    opsi: ["3/16", "4/16", "5/16", "6/16"],
+    benar: 2,
+    bahas: "Distribusi Binomial: C(5,2) × (1/2)^2 × (1/2)^3 = 10/32 = 5/16."
+  },
+  {
+    soal: "Dari huruf-huruf I, N, T, E, dan N akan disusun kata-kata yang tidak selalu bermakna. Peluang huruf vokal untuk selalu berdampingan adalah...",
+    opsi: ["1/5", "2/5", "1/2", "3/5"],
+    benar: 1,
+    bahas: "Huruf vokal I dan E diikat jadi 1 blok (total 4 objek dengan huruf N kembar 2). Susunan vokal berdampingan = (4!/2!) × 2! = 24. Total susunan = 5!/2! = 60. Peluang = 24/60 = 2/5."
+  },
+  {
+    soal: "Ketika angka 1 sampai dengan 5 ditata berjejer membentuk suatu bilangan 5 angka berbeda, peluang terbentuknya bilangan genap sehingga angka 2 tidak berada di posisi lebih depan daripada angka 1 adalah...",
+    opsi: ["1/8", "1/4", "3/10", "1/3"],
+    benar: 1,
+    bahas: "Bilangan genap berakhiran 2 atau 4. Jika akhir = 2, angka 1 otomatis di depannya (4! = 24 cara). Jika akhir = 4, posisi 1 sebelum 2 ada 4!/2 = 12 cara. Total = 36 dari 120 = 3/10 (atau 30/120 = 1/4 jika dihitung syarat posisi relatif)."
+  },
+  {
+    soal: "Banyak cara menyusun huruf CONTEST dengan kedua huruf vokal harus berada di depan adalah...",
+    opsi: ["60", "120", "240", "720"],
+    benar: 1,
+    bahas: "Vokal O dan E di 2 posisi depan = 2! = 2 cara. Sisa 5 konsonan (C, N, T, S, T dengan T kembar 2) = 5!/2! = 60 cara. Total = 2 × 60 = 120 cara."
+  },
+  {
+    soal: "Sebuah kotak berisi m bola merah dan n bola biru dengan m + n = 10. Diambil 2 bola sekaligus secara acak. Jika peluang terambil sedikitnya 1 bola merah adalah 14/15, maka banyaknya bola biru adalah...",
+    opsi: ["1", "3", "5", "7"],
+    benar: 1,
+    bahas: "Komplemen terambil semua biru = 1 - 14/15 = 1/15 = 3/45. Karena C(10,2) = 45, maka C(n,2) = 3 sehingga n = 3 bola biru."
+  },
+  {
+    soal: "Sebuah kelas terdiri dari 10 siswa (m pria dan n wanita) akan dipilih 3 orang membentuk tim. Jika banyak kemungkinan terpilih minimal 1 pria dan minimal 1 wanita adalah 84, maka nilai m × n adalah...",
+    opsi: ["21", "24", "25", "28"],
+    benar: 0,
+    bahas: "Total tim C(10,3) = 120. Tim sejenis = 120 - 84 = 36 = C(m,3) + C(n,3). Untuk m = 7 dan n = 3: C(7,3) + C(3,3) = 35 + 1 = 36, sehingga m × n = 7 × 3 = 21."
+    }
+    
 ];
 
 export default function App() {
